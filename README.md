@@ -4,15 +4,15 @@
 
 ## 下载
 
-**当前版本：2.1.5**
+**当前版本：2.1.6**
 
-[下载驿满连接 2.1.5 主安装包](https://115.29.198.8/api/v1/vpn/downloads/2.1.5)
+[下载驿满连接 2.1.6 主安装包](https://115.29.198.8/api/v1/vpn/downloads/2.1.6)
 
 | 项目 | 内容 |
 | --- | --- |
-| 文件 | `YimanConnect-2.1.5.exe` |
-| 大小 | 22,178,999 字节 |
-| SHA256 | `9f8f4c4e69436cfb6becae8760e092f7e38f0d2a889269b1b327d0e227732bd4` |
+| 文件 | `YimanConnect-2.1.6.exe` |
+| 大小 | 22,183,496 字节 |
+| SHA256 | `eae59084c029c8730e66b03959f632746318925403e9d652b82dc939bd58873f` |
 | 系统 | Intel / AMD 64 位 Windows 10、Windows 11 |
 | 运行库 | .NET Framework 4.8 |
 
@@ -32,7 +32,7 @@
 如需核对下载文件，可在 PowerShell 中运行：
 
 ```powershell
-Get-FileHash .\YimanConnect-2.1.5.exe -Algorithm SHA256
+Get-FileHash .\YimanConnect-2.1.6.exe -Algorithm SHA256
 ```
 
 结果应与上表中的 SHA256 一致。
@@ -40,6 +40,8 @@ Get-FileHash .\YimanConnect-2.1.5.exe -Algorithm SHA256
 ## 主要功能
 
 - 自动检查更新，保留登录和连接偏好。
+- Windows 登录后，按条件清理 FlClash 退出后遗留的失效系统代理。
+- 业务入口、弹窗和更新进度新增轻量动画，并遵循 Windows 动画设置。
 - 按公司授权分流业务流量，不主动改变其他 VPN 的全局模式。
 - 登录页和首页提供“修复连接”，可在授权后重启或修复后台服务。
 - 适配 FlClash 规则模式，复查公司线路绑定并提供冲突诊断。
@@ -81,7 +83,7 @@ YimanConnect.exe --export-diagnostics <报告路径.md>
 
 ## 验证范围
 
-2.1.5 已通过 291 项隔离检查，安装包签名清单、大小和 SHA256 已核验。2026-11-17 推送时，三台在线设备回报升级成功，两台离线设备待接收；该记录只是当时的状态快照。
+2.1.6 通过 306 项隔离检查。发布清单签名、安装包大小和 SHA256 已核验。
 
 以下事项仍需独立实机验收，不能由隔离测试、安装器退出码、VPN 网卡状态或升级成功替代：
 
